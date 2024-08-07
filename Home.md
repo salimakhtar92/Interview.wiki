@@ -1,4 +1,4 @@
-#7 steps to be a Frontend Architect
+# 7 steps to be a Frontend Architect
 https://www.linkedin.com/pulse/7-steps-frontend-architect-juan-cruz-burolleau/
 
 ### 18 GitHub Repositories to Boost Your Career as a Developer
@@ -10,7 +10,7 @@ https://medium.com/@baguilar6174/react-design-patterns-6ab55c5ebafb
 ### Lazy Load
 https://www.dhiwise.com/post/implementing-react-lazy-loading-for-better-app-performance
 
-###JS Coding Interview question
+### JS Coding Interview question
 https://github.com/lydiahallie/javascript-questions
 
 ### ReactJs Interview Question
