@@ -1,4 +1,4 @@
-# 7 steps to be a Frontend Architect
+## 7 steps to be a Frontend Architect
 https://www.linkedin.com/pulse/7-steps-frontend-architect-juan-cruz-burolleau/
 
 ### 18 GitHub Repositories to Boost Your Career as a Developer
